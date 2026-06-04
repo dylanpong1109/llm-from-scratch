@@ -1,0 +1,7 @@
+gpt2/
+__pycache__/
+gpt2-medium355M-sft.pth
+gpt2-small124M-sft.pth
+review_classifier.pth
+model.pth
+sms_spam_collection.zip
